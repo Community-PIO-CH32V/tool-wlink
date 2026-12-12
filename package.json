@@ -1,7 +1,7 @@
 {
   "name": "tool-wlink",
-  "version": "0.23.261209",
-  "description": "An open source WCH-Link library/command line tool written in Rust. Community-PIO-CH32V fork, which adds CH32H4 (QingKe V5) programming and the rom-ram-split command (code flash/SRAM split).",
+  "version": "0.23.261212",
+  "description": "An open source WCH-Link library/command line tool written in Rust. Community-PIO-CH32V fork, which adds CH32H4 (QingKe V5) programming, the rom-ram-split command (code flash/SRAM split) and the option-bytes command (USER, DATA0/DATA1).",
   "keywords": [
     "tools",
     "uploader",
@@ -10,7 +10,6 @@
   "homepage": "https://github.com/Community-PIO-CH32V/wlink",
   "license": "MIT",
   "system": [
-    "windows_x86",
     "windows_amd64"
   ],
   "repository": {
